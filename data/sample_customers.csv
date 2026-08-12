@@ -1,0 +1,31 @@
+customer_id,name,segment,plan_tier,mrr,csat,nps,failed_payments,days_past_due,usage_drop_pct,ticket_count,escalated,last_transcript,prev_csat,prev_nps,prev_failed_payments,prev_days_past_due,prev_usage_drop_pct,prev_ticket_count,prev_escalated
+C001,Aisha Rahman,Enterprise,Enterprise,4200,2,-20,3,45,62,8,1,"I've been waiting three weeks for a fix. If this isn't resolved by Friday I'm cancelling and moving to a competitor.",4,10,1,7,15,3,0
+C002,Ben Carter,Mid-Market,Pro,890,5,40,0,0,5,1,0,"Support was quick — feature request logged, thank you!",5,45,0,0,0,0,0
+C003,Chen Wei,SMB,Starter,120,1,-40,2,21,48,6,1,"This is the third billing error. I want a full refund and I'm done with this product.",3,5,0,0,10,2,0
+C004,Diana Okonkwo,Enterprise,Enterprise,5100,3,0,1,14,35,5,1,"Usage dropped after the last release. Our team is frustrated and evaluating alternatives.",4,20,0,0,8,2,0
+C005,Elena Vasquez,Mid-Market,Pro,720,,,1,10,28,3,0,"Invoice doesn't match what we agreed. Need someone to call me back.",4,15,0,0,5,1,0
+C006,Farid Hassan,SMB,Starter,95,4,30,0,0,0,0,0,"Loving the new dashboard — much clearer for our ops team.",4,25,0,0,0,0,0
+C007,Grace Kim,Enterprise,Enterprise,3800,2,-10,2,30,55,7,1,"We hit a hard outage during month-end close. Escalating to our account manager and considering exit.",5,35,0,0,5,1,0
+C008,Hiro Tanaka,Mid-Market,Pro,650,4,25,0,0,12,2,0,"Minor glitch on export, but chat support fixed it same day.",4,20,0,0,8,1,0
+C009,Imani Nwosu,SMB,Starter,80,1,-50,4,60,70,9,1,"Cancel my subscription. I've asked twice already. This product is unusable for us.",2,-5,1,14,25,4,0
+C010,James O'Brien,Enterprise,Enterprise,2900,3,5,0,5,22,4,0,"Response times have gotten slower. Not a crisis yet but we're watching closely.",4,15,0,0,5,1,0
+C011,Kavya Sharma,Mid-Market,Pro,540,5,50,0,0,0,0,0,"NPS survey: promoters — onboarding was excellent.",5,40,0,0,0,0,0
+C012,Luis Mendoza,SMB,Starter,110,2,-15,1,18,40,5,1,"Payment failed twice and nobody notified us. We almost lost access mid-campaign.",4,10,0,0,8,1,0
+C013,Maya Patel,Enterprise,Enterprise,4600,4,20,0,0,8,1,0,"Quarterly business review went well. Interested in expanding seats.",4,15,0,0,10,2,0
+C014,Noah Bergman,Mid-Market,Pro,780,2,-25,2,28,50,6,1,"Competitor demo'd a cheaper plan with better reporting. Give me a reason to stay.",3,0,0,3,12,2,0
+C015,Olivia Chen,SMB,Starter,60,,,,,,,,,4,20,0,0,0,0,0
+C016,Priya Nair,Enterprise,Enterprise,3400,3,10,1,7,18,3,0,"Billing dispute resolved but took too long. Please improve SLAs.",3,5,2,21,30,5,1
+C017,Quinn Foster,Mid-Market,Pro,610,5,45,0,0,3,0,0,"Happy with performance this quarter. No issues.",4,30,0,0,5,1,0
+C018,Rosa Alvarez,SMB,Starter,140,1,-35,3,40,58,7,1,"I'm extremely frustrated. Chat bots keep looping and I need a human. Refund request filed.",3,0,1,10,20,3,0
+C019,Samir Gupta,Enterprise,Enterprise,5500,2,-5,0,0,45,4,1,"Active users dropped 45% after pricing change. Leadership is reviewing the contract.",5,40,0,0,0,1,0
+C020,Tara Mitchell,Mid-Market,Pro,430,4,15,0,2,15,2,0,"Small delay on ticket #4421 but otherwise fine.",4,20,0,0,10,1,0
+C021,Umar Siddiqui,SMB,Starter,75,3,0,1,12,30,4,0,"Usage feels stuck — maybe we need training? Not sure we'll renew.",4,10,0,0,5,1,0
+C022,Vera Johansson,Enterprise,Enterprise,4100,5,55,0,0,0,0,0,"Renewed early. Team loves the analytics module.",5,50,0,0,0,0,0
+C023,Will Park,Mid-Market,Pro,920,2,-20,2,25,42,5,1,"Failed payment again. If auto-charge isn't fixed I'm switching vendors this month.",4,15,0,5,8,1,0
+C024,Xena Brooks,SMB,Starter,100,4,25,0,0,5,1,0,"Quick question answered in chat. All good.",4,20,0,0,0,0,0
+C025,Yuki Sato,Enterprise,Enterprise,2700,3,5,0,0,25,3,0,"Feature gap vs competitor is growing. Need roadmap clarity before renewal.",4,25,0,0,5,1,0
+C026,Zara Ahmed,Mid-Market,Pro,560,1,-45,3,35,65,8,1,"This is ridiculous — fourth outage this quarter. Cancel immediately and process my refund.",2,-10,1,14,30,4,0
+C027,Aaron Blake,SMB,Starter,85,5,40,0,0,0,0,0,"Smooth experience. Referring a friend.",5,35,0,0,0,0,0
+C028,Bella Cruz,Enterprise,Enterprise,4800,2,-15,1,20,38,6,1,"We opened an escalation. Account health is red in our internal scorecard.",5,30,0,0,5,1,0
+C029,Carlos Rivera,Mid-Market,Pro,700,4,20,0,0,10,1,0,"Slight dip in usage after holidays, expected to recover.",3,-5,2,18,40,5,1
+C030,Deepa Iyer,SMB,Starter,130,2,-30,2,22,52,5,1,"Considering downgrade or cancel — too many bugs for a starter plan price.",4,10,0,0,8,2,0

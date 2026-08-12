@@ -1,0 +1,4 @@
+customer_id,name,segment,plan_tier,mrr,csat,nps,failed_payments,days_past_due,usage_drop_pct,ticket_count,escalated,last_transcript,prev_csat,prev_nps,prev_failed_payments,prev_days_past_due,prev_usage_drop_pct,prev_ticket_count,prev_escalated
+C101,Example High Risk,Enterprise,Enterprise,4200,2,-20,3,45,62,8,1,"If this isn't fixed I'm cancelling and moving to a competitor.",4,10,1,7,15,3,0
+C102,Example Healthy,Mid-Market,Pro,890,5,40,0,0,5,1,0,"Support was quick — thank you!",5,45,0,0,0,0,0
+C103,Example Sparse,SMB,Starter,60,,,,,,,,,4,20,0,0,0,0,0
